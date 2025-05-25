@@ -12,7 +12,7 @@ karate/
 │   └── test/
 │       └── java/
 │           └── features/
-│               ├── restful\_booker/
+│               ├── restful_booker/
 │               │   ├── auth.feature
 │               │   ├── createBooking.feature
 │               │   ├── getBooking.feature
@@ -80,8 +80,7 @@ Maven Surefire will run all test classes ending with `*Test.java`.
 
 Karate supports environment-based configurations using a JavaScript file:
 
-### `karate-config.js` example:
-
+### `karate-config.js`
 ```javascript
 function() {
   var env = karate.env || 'dev';
@@ -146,4 +145,4 @@ Scenario: Generate Auth Token
 
 This project is licensed under the MIT License.
 
-```
+For more information, please refer to the [LICENSE](LICENSE) file in the root directory of this repository.
