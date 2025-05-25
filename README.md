@@ -141,6 +141,9 @@ Scenario: Generate Auth Token
 ** Muhammad Naimatullah Khan**
 ---
 
+## Notes
+https://www.notion.so/KARATE-1fe8fb7b8ffa80319cebe1d82bcb131b?pvs=4
+
 ## License
 
 This project is licensed under the MIT License.
