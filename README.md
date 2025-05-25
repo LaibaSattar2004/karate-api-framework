@@ -1,6 +1,3 @@
-## README.md`
-
-```markdown
 # Karate API Test Automation Framework
 
 This is an API test automation framework built using [Karate DSL](https://github.com/karatelabs/karate) with **JUnit 5**, designed to test the [Restful Booker API](https://restful-booker.herokuapp.com/) and similar services. It includes end-to-end feature flows and supports environment configuration, token handling, and report generation.
