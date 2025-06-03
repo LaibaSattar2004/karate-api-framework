@@ -42,7 +42,7 @@ karate/
 ### Clone the repository
 
 ```bash
-git clone https://naimatullahkhan@bitbucket.org/naimat_ven/karate.git
+git clone https://github.com/jr-naimat-ullah-khan/Karate-API-Framework.git
 cd karate
 ````
 
