@@ -1,5 +1,4 @@
 Feature: Authenticate User
-
   Background:
     * url baseUrl
     * def requestBody =
